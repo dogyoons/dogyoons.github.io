@@ -96,8 +96,7 @@ Mon, Nov 23 | Clustering: K-means clustering | [Lecture 24](lectures/STA035C_Lec
 Wed, Nov 25 | No class (Thanksgiving Holiday) | | | | No office hours
 Fri, Nov 27 | No class (Thanksgiving Holiday) | | | |
 Mon, Nov 30 | Clustering: Hierarchical clustering | [Lecture 25](lectures/STA035C_Lecture25_Fall2026.pdf) | JWHT, Ch 12.4 | | Remote lecture (see [Canvas](https://canvas.ucdavis.edu/courses/1107851/discussion_topics/1737772))
-Wed, Dec 2 | | | | |
-Fri, Dec 4 | | | | |
+Wed, Dec 2 | Review for final exam & Conclusion | [Lecture 26](lectures/STA035C_Lecture26_Fall2026.pdf) | | | Remote office hours on Zoom
  | | | | |
 Wed, Dec 9 | Final exam (8:00--10:00 AM) | | | |
 
